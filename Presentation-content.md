@@ -72,7 +72,8 @@
     - Symfony: WTF
         + Load up an article from the database
         + OMG?!?!?!
-        + Laravel: ```php
+        + Laravel:
+```php
 Article::load(1);
 $article->title = 'So! Much! Magic!';
 $article->save();
@@ -81,7 +82,6 @@ $article->save();
             * `Article`? Never heard of it.
             * You need to load the entity manager for doctrine.
             * LOL you need the container to load the entity manager.
-
 ```php
 $em = $container->get('doctrine')->getManager();
 $article = $em->getRepository(App\Entity\Article::class)->find(1);
