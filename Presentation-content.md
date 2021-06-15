@@ -110,3 +110,11 @@ $em->flush();
     - Laravel: various packages
     - Symfony: no idea how
     - Drupal: Domain Access module
+
+### Testing
+
+* JSON schema validation
+  - with Laravel and PHPUnit
+  - Check in with Jon about his method
+* Postman
+  - schema validation (and why it sucks)
